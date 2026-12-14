@@ -1,0 +1,23 @@
+:root { font-family: system-ui, sans-serif; color-scheme: dark; }
+body { margin: 0; min-height: 100vh; background: #14161c; color: #eceef3; display: grid; place-items: center; }
+.app { --accent: #ff6b6b; width: min(420px, 92vw); padding: 2rem 0; text-align: center; }
+.app.break { --accent: #4ecdc4; }
+h1 { margin: 0 0 1rem; font-weight: 600; }
+button { font: inherit; color: inherit; background: #232733; border: 1px solid #2f3445; border-radius: 8px; padding: .5rem 1rem; cursor: pointer; }
+button:hover { border-color: var(--accent); }
+button.primary { background: var(--accent); border-color: var(--accent); color: #111; font-weight: 600; }
+.tabs, .controls { display: flex; gap: .5rem; justify-content: center; margin: 1rem 0; }
+.tabs .active { border-color: var(--accent); color: var(--accent); }
+.ring { width: 220px; height: 220px; margin: 1.5rem auto; border-radius: 50%; display: grid; place-items: center;
+  background: conic-gradient(var(--accent) var(--pct), #232733 0); position: relative; }
+.ring::before { content: ''; position: absolute; inset: 12px; background: #14161c; border-radius: 50%; }
+.ring span { position: relative; font-size: 3rem; font-variant-numeric: tabular-nums; }
+.muted { color: #8a90a2; }
+.tasks { margin-top: 2rem; text-align: left; }
+.tasks form { display: flex; gap: .5rem; }
+.tasks input[type=text], .tasks form input { flex: 1; background: #1c1f29; border: 1px solid #2f3445; border-radius: 8px; padding: .5rem .75rem; color: inherit; font: inherit; }
+ul { list-style: none; padding: 0; }
+li { display: flex; justify-content: space-between; align-items: center; padding: .5rem 0; border-bottom: 1px solid #232733; }
+li label { display: flex; gap: .6rem; align-items: center; }
+li.done label { text-decoration: line-through; color: #6b7185; }
+li button { padding: 0 .6rem; }
